@@ -7,7 +7,7 @@ export default function Keyboard({onKey, letterStatus}){
         const base =
           "flex items-center justify-center rounded font-semibold uppercase " +
           "select-none cursor-pointer active:scale-95 transition-transform";
-        const size = key.length > 1 ? "px-3 h-12 text-xs" : "w-9 h-12 text-sm";
+          const size = key.length > 1 ? "px-2 sm:px-3 h-10 sm:h-12 text-[10px] sm:text-xs" : "w-7 sm:w-9 h-10 sm:h-12 text-xs sm:text-sm";
         const color =
           key.length > 1
             ? "bg-gray-300 hover:bg-gray-400 text-gray-900"
